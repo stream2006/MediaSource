@@ -9,6 +9,3 @@ https://9280.kstore.vip/cat/index.js.md5
 
 电视直播源：
 https://gh-proxy.com/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
-
-洛雪音乐源：
-https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/lx/latest.js
